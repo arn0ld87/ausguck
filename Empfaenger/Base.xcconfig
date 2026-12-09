@@ -1,0 +1,3 @@
+// Shared build configuration. Per-developer values (signing team) live in the
+// untracked Local.xcconfig next to this file; see README.md.
+#include? "Local.xcconfig"
